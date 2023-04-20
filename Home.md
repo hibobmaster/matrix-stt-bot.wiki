@@ -21,3 +21,6 @@ Glossary<br>
 | download_root | Directory where the model should be saved, defaults is ./models |
 
 Use either `access_token` or `login_id+password`(recommended) to login
+
+***
+Want to chat with ChatGPT, Bing AI, Google Bard? Try our [matrix_chatgpt_bot](https://github.com/hibobmaster/matrix_chatgpt_bot)
