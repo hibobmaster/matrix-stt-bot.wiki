@@ -23,4 +23,4 @@ Glossary<br>
 Use either `access_token` or `login_id+password`(recommended) to login
 
 ***
-Want to chat with ChatGPT, Bing AI, Google Bard? Try our [matrix_chatgpt_bot](https://github.com/hibobmaster/matrix_chatgpt_bot)
+Want to chat with ChatGPT? Try our [matrix_chatgpt_bot](https://github.com/hibobmaster/matrix_chatgpt_bot)
