@@ -13,7 +13,7 @@ Glossary<br>
 |  room_id | if not set bot will work on the rooms it is in  |
 |  import_keys_path | location of the E2E room keys  |
 |  import_keys_password |  E2E room keys password |
-| model_size* | Size of the model to use, tiny, tiny.en, base, base.en, small, small.en, medium, medium.en, large-v1, or large-v2 |
+| model_size* | Size of the model to use, tiny, tiny.en, base, base.en, small, small.en, medium, medium.en, large-v1, large-v2 or large-v3 |
 | device | Device to use for computation ("cpu", "cuda", "auto"), default is cpu |
 | compute_type | Type to use for computation. See https://opennmt.net/CTranslate2/quantization.html |
 | cpu_threads | number of threads to use when running on CPU (4 by default). |
