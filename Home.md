@@ -8,7 +8,7 @@ Glossary<br>
 |  homeserver* | your matrix server address |
 | user_id* | your matrix account name like @xxx.matrix.org |
 |  password | account password |
-|  device_id* | your device id, like GMIAZSVFF |
+|  device_id* | your device id(aka session id)(can use a fake one if login via password) |
 |  access_token | account access_token |
 |  room_id | if not set bot will work on the rooms it is in  |
 |  import_keys_path | location of the E2E room keys  |
@@ -20,7 +20,7 @@ Glossary<br>
 | num_workers | When transcribe() is called from multiple Python threads, having multiple workers enables true parallelism when running the model (concurrent calls to self.model.generate() will run in parallel). This can improve the global throughput at the cost of increased memory usage |
 | download_root | Directory where the model should be saved, defaults is ./models |
 
-Use either `access_token` or `login_id+password`(recommended) to login
+Use either `access_token` or `login_id+password` to login
 
 ***
 Want to chat with ChatGPT? Try our [matrix_chatgpt_bot](https://github.com/hibobmaster/matrix_chatgpt_bot)
